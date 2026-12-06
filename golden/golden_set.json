@@ -1,0 +1,188 @@
+{
+  "dataset": {
+    "n": 50,
+    "seed": 7
+  },
+  "items": [
+    {
+      "item_id": "item_0000",
+      "distortion": "blur_lowlight",
+      "severity": 1,
+      "expected_verdict": "ok",
+      "truth": {
+        "vendor_name": "Parmer, Bala and Sagar",
+        "invoice_no": "INV-314088",
+        "date": "04/02/2026",
+        "total": "13724.55"
+      }
+    },
+    {
+      "item_id": "item_0001",
+      "distortion": "blur_lowlight",
+      "severity": 2,
+      "expected_verdict": "ok",
+      "truth": {
+        "vendor_name": "Narayanan and Sons",
+        "invoice_no": "INV-125739",
+        "date": "23/06/2025",
+        "total": "6225.40"
+      }
+    },
+    {
+      "item_id": "item_0002",
+      "distortion": "blur_lowlight",
+      "severity": 3,
+      "expected_verdict": "ok",
+      "truth": {
+        "vendor_name": "Parekh, Aggarwal and Garg",
+        "invoice_no": "INV-963831",
+        "date": "24/01/2026",
+        "total": "12283.16"
+      }
+    },
+    {
+      "item_id": "item_0003",
+      "distortion": "rotation_skew",
+      "severity": 1,
+      "expected_verdict": "ok",
+      "truth": {
+        "vendor_name": "Bawa PLC",
+        "invoice_no": "INV-717533",
+        "date": "18/10/2025",
+        "total": "2504.83"
+      }
+    },
+    {
+      "item_id": "item_0004",
+      "distortion": "rotation_skew",
+      "severity": 2,
+      "expected_verdict": "ok",
+      "truth": {
+        "vendor_name": "Aurora-Parmer",
+        "invoice_no": "INV-905302",
+        "date": "22/09/2025",
+        "total": "12790.90"
+      }
+    },
+    {
+      "item_id": "item_0005",
+      "distortion": "rotation_skew",
+      "severity": 3,
+      "expected_verdict": "ok",
+      "truth": {
+        "vendor_name": "Sami Ltd",
+        "invoice_no": "INV-110391",
+        "date": "28/02/2026",
+        "total": "5161.30"
+      }
+    },
+    {
+      "item_id": "item_0006",
+      "distortion": "lowres",
+      "severity": 1,
+      "expected_verdict": "ok",
+      "truth": {
+        "vendor_name": "Deol-Kaul",
+        "invoice_no": "INV-947661",
+        "date": "26/01/2026",
+        "total": "13970.78"
+      }
+    },
+    {
+      "item_id": "item_0007",
+      "distortion": "lowres",
+      "severity": 2,
+      "expected_verdict": "ok",
+      "truth": {
+        "vendor_name": "Toor Ltd",
+        "invoice_no": "INV-246889",
+        "date": "15/04/2025",
+        "total": "1091.24"
+      }
+    },
+    {
+      "item_id": "item_0008",
+      "distortion": "lowres",
+      "severity": 3,
+      "expected_verdict": "ok",
+      "truth": {
+        "vendor_name": "Hora-Sachdev",
+        "invoice_no": "INV-880328",
+        "date": "20/09/2025",
+        "total": "16917.15"
+      }
+    },
+    {
+      "item_id": "item_0011",
+      "distortion": "blur_lowlight",
+      "severity": 3,
+      "expected_verdict": "ok",
+      "truth": {
+        "vendor_name": "Sarma-Thakur",
+        "invoice_no": "INV-467865",
+        "date": "24/08/2025",
+        "total": "8775.76"
+      }
+    },
+    {
+      "item_id": "item_0014",
+      "distortion": "rotation_skew",
+      "severity": 3,
+      "expected_verdict": "ok",
+      "truth": {
+        "vendor_name": "Mody, Choudhry and Goyal",
+        "invoice_no": "INV-774604",
+        "date": "08/11/2025",
+        "total": "16659.81"
+      }
+    },
+    {
+      "item_id": "item_0017",
+      "distortion": "lowres",
+      "severity": 3,
+      "expected_verdict": "ok",
+      "truth": {
+        "vendor_name": "Jain-Madan",
+        "invoice_no": "INV-918616",
+        "date": "10/01/2026",
+        "total": "6702.01"
+      }
+    },
+    {
+      "item_id": "item_0026",
+      "distortion": "lowres",
+      "severity": 3,
+      "expected_verdict": "ok",
+      "truth": {
+        "vendor_name": "Vyas, Reddy and Gokhale",
+        "invoice_no": "INV-612371",
+        "date": "04/10/2025",
+        "total": "13184.60"
+      }
+    },
+    {
+      "item_id": "item_0046",
+      "distortion": "blur_lowlight",
+      "severity": 2,
+      "expected_verdict": "needs_review",
+      "truth": {
+        "vendor_name": "Kota-Rattan",
+        "invoice_no": "INV-849816",
+        "date": "04/08/2025",
+        "total": "4769.59"
+      }
+    },
+    {
+      "item_id": "item_0048",
+      "distortion": "rotation_skew",
+      "severity": 1,
+      "expected_verdict": "needs_review",
+      "truth": {
+        "vendor_name": "Patel, Contractor and Ahluwalia",
+        "invoice_no": "INV-591070",
+        "date": "20/11/2025",
+        "total": "7323.16"
+      }
+    }
+  ]
+}
